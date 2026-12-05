@@ -16,6 +16,7 @@ Security & Privacy Researcher
 ## Research & Professional Experience
 - Researcher, Seoul Women's University
 - Former Network Security Engineer, NCSoft
+- Master's Student, Korea University
 
 ## Research Projects
 - Android Malware Detection
